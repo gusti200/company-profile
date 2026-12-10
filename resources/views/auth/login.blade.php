@@ -42,6 +42,9 @@
         </form>
         <div class="text-center mt-3"><a href="{{ route('home') }}" class="small">&larr; Kembali ke website</a></div>
     </div>
+    <div class="text-center mt-3">
+        <label for="" class="form-label">admin@rich.test / password123</label>
+    </div>
 </div>
 </body>
 </html>
